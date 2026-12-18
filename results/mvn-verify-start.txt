@@ -1,0 +1,64 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< mn.edu.must.sqat:lab15-review-ci >------------------
+[INFO] Building lab15-review-ci 1.0
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ lab15-review-ci ---
+[INFO] Deleting /home/bjaj/Uni/4A/F.CSA313/fcsa313_lab15/target
+[INFO] 
+[INFO] --- maven-checkstyle-plugin:3.3.1:check (checkstyle-check) @ lab15-review-ci ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- jacoco-maven-plugin:0.8.12:prepare-agent (default) @ lab15-review-ci ---
+[INFO] argLine set to -javaagent:/home/bjaj/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/bjaj/Uni/4A/F.CSA313/fcsa313_lab15/target/jacoco.exec
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ lab15-review-ci ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /home/bjaj/Uni/4A/F.CSA313/fcsa313_lab15/src/main/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.13.0:compile (default-compile) @ lab15-review-ci ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug release 21] to target/classes
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ lab15-review-ci ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /home/bjaj/Uni/4A/F.CSA313/fcsa313_lab15/src/test/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.13.0:testCompile (default-testCompile) @ lab15-review-ci ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 21] to target/test-classes
+[INFO] 
+[INFO] --- maven-surefire-plugin:3.2.5:test (default-test) @ lab15-review-ci ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running mn.edu.must.sqat.CalculatorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.080 s -- in mn.edu.must.sqat.CalculatorTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- maven-jar-plugin:2.4:jar (default-jar) @ lab15-review-ci ---
+[INFO] Building jar: /home/bjaj/Uni/4A/F.CSA313/fcsa313_lab15/target/lab15-review-ci-1.0.jar
+[INFO] 
+[INFO] --- jacoco-maven-plugin:0.8.12:report (report) @ lab15-review-ci ---
+[INFO] Loading execution data file /home/bjaj/Uni/4A/F.CSA313/fcsa313_lab15/target/jacoco.exec
+[INFO] Analyzed bundle 'lab15-review-ci' with 1 classes
+[INFO] 
+[INFO] --- jacoco-maven-plugin:0.8.12:check (coverage-check) @ lab15-review-ci ---
+[INFO] Loading execution data file /home/bjaj/Uni/4A/F.CSA313/fcsa313_lab15/target/jacoco.exec
+[INFO] Analyzed bundle 'lab15-review-ci' with 1 classes
+[INFO] All coverage checks have been met.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.184 s
+[INFO] Finished at: 2026-12-19T00:23:17+08:00
+[INFO] ------------------------------------------------------------------------
